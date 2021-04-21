@@ -162,9 +162,9 @@ The number of temperature traces in this file is equal to the number of power tr
 ## Grid Transient Results File (.grid.ttrace)
 This file is created when the `-grid_transient_file <filename>` option is given. HotSpot lists the transient simulation temperatures of every grid cell in the following format:
 
-t = <time>
-Layer <layerNum>:
-0 <temp 0>
-1 <temp 1>
-...
-n-1 <temp n-1>
+    t = <time>
+    Layer <layerNum>:
+    0 <temp 0>
+    1 <temp 1>
+    ...
+    n-1 <temp n-1>
