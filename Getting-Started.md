@@ -17,7 +17,7 @@ The simplest way to build HotSpot is to simply:
 
 `cd HotSpot && make`
 
-We recommend building HotSpot with the SuperLU library. If you installed SuperLU as described in Step 1, you can include it when building:
+We recommend building HotSpot with the SuperLU library. If you installed SuperLU as described in Step 2, you can include it when building:
 
 `cd HotSpot && make SUPERLU=1`
 
